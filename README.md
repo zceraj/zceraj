@@ -4,7 +4,7 @@ I'm currently completing my final year as a Computer Science student at Northeas
 
 ### Familiar with...  
 #### Languages 
-Java, Python, TypeScript/JavaScript, C, Kotlin, SQL, TypeScript
+TypeScript/JavaScript, Python, Java, C, Kotlin, SQL
 #### Frameworks and Libraries  
 React, LangChain/LangGraph, Streamlit
 #### Databases 
